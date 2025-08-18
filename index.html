@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agosto Lilás - Conscientização sobre violência contra a mulher">
+    <title>Agosto Lilás</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"> <!-- Google Font -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f7f7f7;
+            color: #a24bc4;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #7c4dff;
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        .banner {
+            width: 100%;
+            height: 500px;
+            background: url('file-L8McLm77JdaQwKrSN4Bbhb.png') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .banner h2 {
+            z-index: 1;
+            font-size: 3.5rem;
+            color: white;
+            text-transform: uppercase;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        section {
+            padding: 3rem 1rem;
+            text-align: center;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin: 2rem auto;
+            max-width: 1100px;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #7c4dff;
+            margin-bottom: 1rem;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            color: #4d144d;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            background-color: #f3c9f5;
+            color: #7c4dff;
+            padding: 1rem 2rem;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 25px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: #e5b2ff;
+            transform: translateY(-3px);
+        }
+
+        .content {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .content div {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+        }
+
+        .content div h3 {
+            font-size: 1.8rem;
+            color: #7c4dff;
+            margin-bottom: 1rem;
+        }
+
+        .content div p {
+            font-size: 1.1rem;
+            color: #e571eb;
+            margin-bottom: 2rem;
+        }
+
+        footer {
+            background-color: #7c4dff;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .banner h2 {
+                font-size: 2.5rem;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+
+            .cta-button {
+                font-size: 1rem;
+                padding: 0.8rem 1.5rem;
+            }
+
+            footer p {
+                font-size: 0.9rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agosto Lilás</h1>
+        <p>Conscientização e Combate à Violência Contra a Mulher</p>
+    </header>
+
+    <!-- Imagem do Banner -->
+    <section class="banner">
+        <h2>Juntos pelo Fim da Violência Contra a Mulher</h2>
+    </section>
+
+    <section>
+        <h2>O que é o Agosto Lilás?</h2>
+        <p>Agosto Lilás é o mês de conscientização sobre a violência contra a mulher, especialmente em relação à violência doméstica. Durante este mês, diversas campanhas e ações são realizadas para informar a população e incentivar a denúncia.</p>
+
+        <a href="#participar" class="cta-button">Participe da Campanha</a>
+    </section>
+
+    <section id="participar">
+        <h2>Como Ajudar</h2>
+        <div class="content">
+            <div>
+                <h3>Doações</h3>
+                <p>Você pode fazer doações para instituições que oferecem apoio às mulheres vítimas de violência.</p>
+                <a href="#" class="cta-button">Doe Agora</a>
+            </div>
+            <div>
+                <h3>Denuncie</h3>
+                <p>Se você ou alguém que você conhece está passando por violência doméstica, denuncie! Ligue para o Disque 180.</p>
+                <a href="https://www.gov.br/mdh/pt-br" class="cta-button" target="_blank">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
